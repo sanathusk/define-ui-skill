@@ -1,0 +1,23 @@
+{
+  "skill_name": "define-ui",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I want to design the UI requirements for a login page for our application. We need standard email/password login and a Google OAuth login. Let's define the requirements.",
+      "expected_output": "The agent should initialize context/requirements/ui/index.md, create context/requirements/ui/pages/login/index.md with the login requirements, recommend an answer to the first question, and ask exactly one clarifying question about the login flow.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Let's design the dashboard route. It will show client profiles and their active transaction records. Can we define the layout?",
+      "expected_output": "The agent should check the CONTEXT.md glossary first. If any terms (like 'User' or 'Order') conflict with 'client profiles' or 'transaction records', it should challenge the user's terminology immediately, ask a single question, and suggest standard terminology.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Let's detail the user order history page. A user should be able to view their orders and cancel individual items from an order.",
+      "expected_output": "The agent should search the codebase to verify if order cancellations are supported, detect any mismatch if the code only supports full cancellation, call out the contradiction, ask one question, and recommend a path forward.",
+      "files": []
+    }
+  ]
+}

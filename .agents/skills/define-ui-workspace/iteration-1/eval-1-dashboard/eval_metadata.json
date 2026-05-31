@@ -1,0 +1,6 @@
+{
+  "eval_id": 1,
+  "eval_name": "eval-1-dashboard",
+  "prompt": "Let's design the dashboard route. It will show client profiles and their active transaction records. Can we define the layout?",
+  "assertions": []
+}

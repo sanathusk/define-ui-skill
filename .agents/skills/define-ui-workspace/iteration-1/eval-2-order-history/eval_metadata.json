@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "eval-2-order-history",
+  "prompt": "Let's detail the user order history page. A user should be able to view their orders and cancel individual items from an order.",
+  "assertions": []
+}
