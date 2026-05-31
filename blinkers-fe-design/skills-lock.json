@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "define-ui": {
+      "source": "sanathusk/define-ui-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "f888688f8d92d94bb422a9a1bf06499f39357249dc81524996b621d5a47d7891"
+    }
+  }
+}
