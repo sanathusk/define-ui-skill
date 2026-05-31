@@ -1,4 +1,4 @@
 .agents/skills/define-ui-workspace/
 context/requirements/
-context/CONTEXT.md
+context.md
 src/orders.py

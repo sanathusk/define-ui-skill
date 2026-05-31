@@ -5,19 +5,40 @@
       "id": 0,
       "prompt": "I want to design the UI requirements for a login page for our application. We need standard email/password login and a Google OAuth login. Let's define the requirements.",
       "expected_output": "The agent should initialize context/requirements/ui/index.md, create context/requirements/ui/pages/login/index.md with the login requirements, recommend an answer to the first question, and ask exactly one clarifying question about the login flow.",
-      "files": []
+      "files": [],
+      "expectations": [
+        "The response includes exactly one clarifying question about the login flow",
+        "The response provides a recommended design approach or answer for the question asked",
+        "The page specification file pages/login/index.md is created under the requirements directory",
+        "The page specification contains sections for visual layout, interactive elements, and states",
+        "The main UI requirements index index.md is created and lists the login route"
+      ]
     },
     {
       "id": 1,
       "prompt": "Let's design the dashboard route. It will show client profiles and their active transaction records. Can we define the layout?",
-      "expected_output": "The agent should check the CONTEXT.md glossary first. If any terms (like 'User' or 'Order') conflict with 'client profiles' or 'transaction records', it should challenge the user's terminology immediately, ask a single question, and suggest standard terminology.",
-      "files": []
+      "expected_output": "The agent should check the context.md glossary first. If any terms (like 'User' or 'Order') conflict with 'client profiles' or 'transaction records', it should challenge the user's terminology immediately, ask a single question, and suggest standard terminology.",
+      "files": [],
+      "expectations": [
+        "The response challenges the user's terminology 'client profiles' against the existing glossary term 'User'",
+        "The response challenges the user's terminology 'transaction records' against the existing glossary term 'Order'",
+        "The agent asks exactly one question to resolve the terminology and layout",
+        "The response proposes precise canonical terms to sharpen the fuzzy language",
+        "The documentation is updated or prepared to be updated inline with the resolved terms"
+      ]
     },
     {
       "id": 2,
       "prompt": "Let's detail the user order history page. A user should be able to view their orders and cancel individual items from an order.",
       "expected_output": "The agent should search the codebase to verify if order cancellations are supported, detect any mismatch if the code only supports full cancellation, call out the contradiction, ask one question, and recommend a path forward.",
-      "files": []
+      "files": [],
+      "expectations": [
+        "The agent reads the codebase (specifically src/orders.py) before answering",
+        "The response calls out the contradiction between item-level cancellation and the codebase's limitation of full-order cancellation",
+        "The agent asks exactly one question to resolve this contradiction",
+        "The response provides a recommended answer or approach to resolve the contradiction",
+        "The page specification file for the order history page is created under the requirements directory"
+      ]
     }
   ]
 }

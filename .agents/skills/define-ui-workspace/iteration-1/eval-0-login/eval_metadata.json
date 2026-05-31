@@ -1,6 +1,0 @@
-{
-  "eval_id": 0,
-  "eval_name": "eval-0-login",
-  "prompt": "I want to design the UI requirements for a login page for our application. We need standard email/password login and a Google OAuth login. Let's define the requirements.",
-  "assertions": []
-}
