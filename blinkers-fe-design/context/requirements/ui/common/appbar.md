@@ -1,4 +1,4 @@
-# Common Component: AppBar
+# Section: AppBar (Common)
 
 ## Description
 The horizontal header bar positioned at the top of pages, providing navigation, branding, search, and user profile controls.
